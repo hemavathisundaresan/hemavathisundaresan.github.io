@@ -1358,3 +1358,6 @@ button {
         transform: none;
     }
 }
+.nav-links a.active-link {
+    color: var(--purple-dark);
+}
