@@ -11,451 +11,304 @@
 
 <body>
 
-    <div class="page-loader" id="loader">
-        <span>H.</span>
-    </div>
-
-    <header class="header">
+    <header>
         <nav class="navbar">
-            <a href="#home" class="logo">H<span>.</span></a>
+            <a href="#home" class="logo">HS<span>.</span></a>
 
-            <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
-                ☰
-            </button>
-
-            <ul class="nav-links" id="navLinks">
+            <ul class="nav-links">
                 <li><a href="#home">Home</a></li>
                 <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
                 <li><a href="#projects">Projects</a></li>
-                <li><a href="#education">Journey</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#education">Education</a></li>
                 <li><a href="#contact">Contact</a></li>
+                <li><a href="Hemavathi.pdf" class="nav-resume" target="_blank">Resume ↗</a></li>
             </ul>
 
-            <a href="Hemavathi.pdf" target="_blank" class="nav-resume">
-                My Resume ↗
-            </a>
+            <div class="menu-toggle" id="menu-toggle">☰</div>
         </nav>
     </header>
 
     <main>
 
-        <!-- HERO SECTION -->
+        <!-- HERO -->
         <section class="hero" id="home">
-
-            <div class="hero-content reveal">
-                <div class="availability">
-                    <span class="status-dot"></span>
-                    OPEN TO OPPORTUNITIES
-                </div>
-
-                <p class="intro-text">HELLO, I'M</p>
+            <div class="hero-content">
+                <p class="eyebrow">HELLO, I'M</p>
 
                 <h1 class="hero-name">
                     HEMAVATHI
                     <span>SUNDARESAN.</span>
                 </h1>
 
-                <h2 class="hero-role">
-                    Data Science Graduate
-                    <span>| AI/ML Enthusiast</span>
-                </h2>
+                <h2>Data Science Graduate | AI/ML Enthusiast</h2>
 
-                <p class="hero-description">
-                    I enjoy exploring data, building machine learning
-                    solutions and discovering how Artificial Intelligence
-                    can make a difference in the real world.
+                <p>
+                    Passionate about transforming data into meaningful insights
+                    and building intelligent solutions using Python,
+                    Machine Learning and Generative AI.
                 </p>
 
                 <div class="hero-buttons">
-                    <a href="#projects" class="btn btn-primary">
-                        Explore My Work ↗
-                    </a>
-
-                    <a href="Hemavathi.pdf" target="_blank" class="btn btn-outline">
-                        View Resume ↗
+                    <a href="#projects" class="btn-primary">Explore My Work ↗</a>
+                    <a href="Hemavathi.pdf" class="btn-secondary" target="_blank">
+                        Download Resume ↓
                     </a>
                 </div>
 
-                <div class="hero-socials">
-                    <a href="https://github.com/hemavathisundaresan"
-                       target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-
-                    <a href="https://www.linkedin.com/in/hemasundar88/"
-                       target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+                <div class="social-links">
+                    <a href="https://github.com/hemavathisundaresan" target="_blank">GitHub ↗</a>
+                    <a href="https://www.linkedin.com/in/hemasundar88/" target="_blank">LinkedIn ↗</a>
                 </div>
             </div>
 
-            <div class="hero-visual reveal">
-                <div class="image-decoration decoration-one"></div>
-                <div class="image-decoration decoration-two"></div>
-
-                <div class="profile-frame">
+            <div class="hero-image">
+                <div class="profile-image-wrapper">
                     <img
                         src="./profile.jpeg"
                         alt="Hemavathi Sundaresan"
                         class="profile-image"
                         onerror="this.style.display='none'; document.getElementById('photoFallback').style.display='flex';"
                     >
-
-                    <div class="photo-fallback" id="photoFallback">
-                        <span>H</span>
-                        <p>Profile photo could not load</p>
+                    <div id="photoFallback" style="display:none;">
+                        HS
                     </div>
                 </div>
 
                 <div class="floating-card">
-                    <span class="floating-icon">✦</span>
-                    <div>
-                        <strong>Curious Mind.</strong>
-                        <small>Constantly Learning.</small>
-                    </div>
+                    <span>✦</span> AI & Data Science
                 </div>
-
-                <div class="floating-sticker">DATA<br>DRIVEN</div>
             </div>
-
-            <div class="hero-bottom">
-                <span>SCROLL TO EXPLORE</span>
-                <span class="scroll-line"></span>
-                <span>01 — 06</span>
-            </div>
-
         </section>
 
         <!-- ABOUT -->
-        <section class="section about-section" id="about">
-
-            <div class="section-top reveal">
-                <span class="section-number">01 / ABOUT ME</span>
-                <span class="section-small">A LITTLE INTRODUCTION</span>
+        <section class="section" id="about">
+            <div class="section-heading">
+                <p class="eyebrow">GET TO KNOW ME</p>
+                <h2>About Me<span>.</span></h2>
             </div>
 
-            <div class="about-layout">
+            <p>
+                I'm Hemavathi Sundaresan, a Data Science graduate interested
+                in Artificial Intelligence, Machine Learning and Generative AI.
+                I enjoy exploring data, developing machine learning models
+                and creating practical AI-powered applications.
 
-                <div class="about-heading reveal">
-                    <h2>
-                        Learning.
-                        Building.
-                        <span>Growing.</span>
-                    </h2>
-                </div>
-
-                <div class="about-description reveal">
-                    <p class="large-paragraph">
-                        I'm Hemavathi, a Data Science graduate
-                        passionate about technology, data and
-                        Artificial Intelligence.
-                    </p>
-
-                    <p>
-                        I have hands-on experience working with Python,
-                        data analysis and machine learning through
-                        academic and personal projects.
-                    </p>
-
-                    <p>
-                        Currently, I'm expanding my knowledge in
-                        Generative AI and exploring ways to build
-                        practical AI-powered applications.
-                    </p>
-
-                    <a href="Hemavathi.pdf" target="_blank" class="text-link">
-                        More about my background ↗
-                    </a>
-                </div>
-
-            </div>
-
-            <div class="stats-grid">
-                <div class="stat-card">
-                    <strong>03+</strong>
-                    <span>Hands-on Projects</span>
-                </div>
-
-                <div class="stat-card">
-                    <strong>8.1</strong>
-                    <span>Graduation CGPA</span>
-                </div>
-
-                <div class="stat-card">
-                    <strong>AI/ML</strong>
-                    <span>Learning & Building</span>
-                </div>
-            </div>
-
-        </section>
-
-        <!-- SKILLS -->
-        <section class="section skills-section" id="skills">
-
-            <div class="section-top reveal">
-                <span class="section-number">02 / MY SKILLS</span>
-                <span class="section-small">TOOLS & TECHNOLOGIES</span>
-            </div>
-
-            <div class="section-heading reveal">
-                <h2>My technical <span>toolkit.</span></h2>
-                <p>Technologies and concepts I've been learning and working with.</p>
-            </div>
-
-            <div class="skills-grid">
-
-                <div class="skill-card reveal">
-                    <span class="skill-index">01</span>
-                    <div class="skill-symbol">⌨</div>
-                    <h3>Programming</h3>
-                    <p>Python, SQL, HTML</p>
-                </div>
-
-                <div class="skill-card reveal">
-                    <span class="skill-index">02</span>
-                    <div class="skill-symbol">◈</div>
-                    <h3>Python Libraries</h3>
-                    <p>Pandas, NumPy, Matplotlib, Scikit-learn, Plotly</p>
-                </div>
-
-                <div class="skill-card reveal">
-                    <span class="skill-index">03</span>
-                    <div class="skill-symbol">▦</div>
-                    <h3>Data Science</h3>
-                    <p>Data Cleaning, EDA, Preprocessing, Visualization</p>
-                </div>
-
-                <div class="skill-card reveal">
-                    <span class="skill-index">04</span>
-                    <div class="skill-symbol">✳</div>
-                    <h3>Machine Learning</h3>
-                    <p>Classification, Regression, Model Training, Evaluation</p>
-                </div>
-
-                <div class="skill-card reveal">
-                    <span class="skill-index">05</span>
-                    <div class="skill-symbol">◎</div>
-                    <h3>Deep Learning</h3>
-                    <p>Neural Networks, CNN Fundamentals</p>
-                </div>
-
-                <div class="skill-card reveal">
-                    <span class="skill-index">06</span>
-                    <div class="skill-symbol">⌘</div>
-                    <h3>Tools & Technologies</h3>
-                    <p>VS Code, Jupyter Notebook, Git, GitHub</p>
-                </div>
-
-                <div class="skill-card reveal">
-                    <span class="skill-index">07</span>
-                    <div class="skill-symbol">✧</div>
-                    <h3>Generative AI</h3>
-                    <p>Currently Learning, RAG Fundamentals</p>
-                </div>
-
-            </div>
-
+                I am continuously improving my technical skills and looking
+                for opportunities to contribute to real-world projects.
+            </p>
         </section>
 
         <!-- PROJECTS -->
-        <section class="section projects-section" id="projects">
-
-            <div class="section-top reveal">
-                <span class="section-number">03 / SELECTED WORK</span>
-                <span class="section-small">IDEAS INTO PROJECTS</span>
-            </div>
-
-            <div class="section-heading reveal">
-                <h2>Things I've <span>created.</span></h2>
-                <p>A selection of projects from my Data Science and AI/ML journey.</p>
+        <section class="section" id="projects">
+            <div class="section-heading">
+                <p class="eyebrow">WHAT I'VE BUILT</p>
+                <h2>Featured Projects<span>.</span></h2>
+                <p>Practical projects exploring Machine Learning, AI and Generative AI.</p>
             </div>
 
             <div class="projects-grid">
 
-                <article class="project-card project-purple reveal">
-                    <div class="project-top">
-                        <span>01 / MACHINE LEARNING</span>
-                        <span class="project-icon">🌱</span>
+                <!-- PROJECT 01 -->
+                <article class="project-card">
+                    <div class="project-number">01</div>
+                    <h3>Crop Prediction Using Machine Learning</h3>
+
+                    <p>
+                        Developed a machine learning model to predict suitable
+                        crops based on agricultural and environmental parameters.
+                        Implemented a Decision Tree model and evaluated its
+                        prediction performance.
+                    </p>
+
+                    <div class="project-tags">
+                        <span>Python</span>
+                        <span>Machine Learning</span>
+                        <span>Decision Tree</span>
                     </div>
 
-                    <div class="project-content">
-                        <h3>Crop Prediction Using Machine Learning</h3>
+                    <p class="project-result">97.95% Test Accuracy</p>
 
-                        <p>
-                            Developed a crop recommendation model using
-                            agricultural and environmental data to predict
-                            suitable crops.
-                        </p>
-
-                        <div class="project-tags">
-                            <span>Python</span>
-                            <span>Pandas</span>
-                            <span>Scikit-learn</span>
-                            <span>Decision Tree</span>
-                        </div>
-
-                        <div class="project-result">
-                            <strong>97.95%</strong>
-                            <span>Test Accuracy</span>
-                        </div>
-
-                        <a href="https://github.com/hemavathisundaresan/Crop_Prediction_ML"
-                           target="_blank" rel="noopener noreferrer">
-                            View Project <span>↗</span>
-                        </a>
-                    </div>
+                    <a href="https://github.com/hemavathisundaresan/Crop_Prediction_ML"
+                       target="_blank">
+                        View Project ↗
+                    </a>
                 </article>
 
-                <article class="project-card project-peach reveal">
-                    <div class="project-top">
-                        <span>02 / TIME SERIES</span>
-                        <span class="project-icon">📈</span>
+                <!-- PROJECT 02 -->
+                <article class="project-card">
+                    <div class="project-number">02</div>
+                    <h3>Stock Price Prediction</h3>
+
+                    <p>
+                        Developed a stock price prediction application using
+                        historical market data. Used Yahoo Finance data,
+                        time-series forecasting and interactive visualizations
+                        to explore stock trends.
+                    </p>
+
+                    <div class="project-tags">
+                        <span>Python</span>
+                        <span>Streamlit</span>
+                        <span>AutoReg</span>
+                        <span>Plotly</span>
                     </div>
 
-                    <div class="project-content">
-                        <h3>Stock Price Prediction</h3>
-
-                        <p>
-                            Developed a stock price prediction application
-                            using historical market data and AutoReg
-                            forecasting techniques.
-                        </p>
-
-                        <div class="project-tags">
-                            <span>Python</span>
-                            <span>YFinance</span>
-                            <span>Plotly</span>
-                            <span>Statsmodels</span>
-                        </div>
-
-                        <div class="project-result">
-                            <strong>AutoReg</strong>
-                            <span>Forecasting Model</span>
-                        </div>
-
-                        <a href="https://github.com/hemavathisundaresan/Stock-Price-Prediction-ML"
-                           target="_blank" rel="noopener noreferrer">
-                            View Project <span>↗</span>
-                        </a>
-                    </div>
+                    <a href="https://github.com/hemavathisundaresan/Stock-Price-Prediction-ML"
+                       target="_blank">
+                        View Project ↗
+                    </a>
                 </article>
 
-                <article class="project-card project-blue reveal">
-                    <div class="project-top">
-                        <span>03 / DEEP LEARNING</span>
-                        <span class="project-icon">🚗</span>
+                <!-- PROJECT 03 -->
+                <article class="project-card">
+                    <div class="project-number">03</div>
+                    <h3>Driver Drowsiness Detection</h3>
+
+                    <p>
+                        Developed a CNN-based deep learning system to detect
+                        driver drowsiness using eye-state classification.
+                        The application monitors eye closure and triggers
+                        an alert when prolonged eye closure is detected.
+                    </p>
+
+                    <div class="project-tags">
+                        <span>Python</span>
+                        <span>TensorFlow</span>
+                        <span>CNN</span>
+                        <span>Deep Learning</span>
                     </div>
 
-                    <div class="project-content">
-                        <h3>Driver Drowsiness Detection</h3>
+                    <p class="project-result">98.17% Validation Accuracy</p>
 
-                        <p>
-                            Built a CNN-based eye-state classification
-                            system to identify driver drowsiness and
-                            trigger an alert when prolonged eye closure
-                            is detected.
-                        </p>
+                    <a href="https://github.com/hemavathisundaresan/Driver-Drowsiness-Detection"
+                       target="_blank">
+                        View Project ↗
+                    </a>
+                </article>
 
-                        <div class="project-tags">
-                            <span>Python</span>
-                            <span>TensorFlow</span>
-                            <span>CNN</span>
-                            <span>Streamlit</span>
-                        </div>
+                <!-- PROJECT 04: PDF RAG CHATBOT -->
+                <article class="project-card">
+                    <div class="project-number">04</div>
+                    <h3>PDF RAG Chatbot</h3>
 
-                        <div class="project-result">
-                            <strong>98.17%</strong>
-                            <span>Validation Accuracy</span>
-                        </div>
+                    <p>
+                        Built an AI-powered PDF question-answering application
+                        using Retrieval-Augmented Generation (RAG).
+                        Users can upload a PDF and ask questions about its
+                        content. The system retrieves relevant document
+                        information using ChromaDB and generates
+                        context-aware answers with a locally running
+                        Llama 3.2 model through Ollama.
+                    </p>
 
-                        <a href="https://github.com/hemavathisundaresan/Driver-Drowsiness-Detection"
-                           target="_blank" rel="noopener noreferrer">
-                            View Project <span>↗</span>
-                        </a>
+                    <div class="project-tags">
+                        <span>Python</span>
+                        <span>FastAPI</span>
+                        <span>RAG</span>
+                        <span>ChromaDB</span>
+                        <span>Ollama</span>
+                        <span>Llama 3.2</span>
                     </div>
+
+                    <p class="project-result">Local LLM · Document Q&A</p>
+
+                    <span class="project-status">Generative AI Project</span>
                 </article>
 
             </div>
-
         </section>
 
-        <!-- EXPERIENCE AND EDUCATION -->
-        <section class="section journey-section" id="education">
-
-            <div class="section-top reveal">
-                <span class="section-number">04 / MY JOURNEY</span>
-                <span class="section-small">EDUCATION & EXPERIENCE</span>
+        <!-- SKILLS -->
+        <section class="section" id="skills">
+            <div class="section-heading">
+                <p class="eyebrow">MY TOOLKIT</p>
+                <h2>Skills & Technologies<span>.</span></h2>
             </div>
 
-            <div class="section-heading reveal">
-                <h2>Where it <span>started.</span></h2>
+            <div class="skills-container">
+                <div class="project-tags">
+                    <span>Python</span>
+                    <span>SQL</span>
+                    <span>Pandas</span>
+                    <span>NumPy</span>
+                    <span>Matplotlib</span>
+                    <span>Data Analysis</span>
+                    <span>Data Cleaning</span>
+                    <span>Exploratory Data Analysis</span>
+                    <span>Machine Learning</span>
+                    <span>Deep Learning</span>
+                    <span>TensorFlow</span>
+                    <span>Scikit-learn</span>
+                    <span>FastAPI</span>
+                    <span>Generative AI</span>
+                    <span>RAG</span>
+                    <span>ChromaDB</span>
+                    <span>Ollama</span>
+                    <span>HTML</span>
+                    <span>GitHub</span>
+                    <span>VS Code</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- EDUCATION -->
+        <section class="section" id="education">
+            <div class="section-heading">
+                <p class="eyebrow">MY BACKGROUND</p>
+                <h2>Education & Experience<span>.</span></h2>
             </div>
 
             <div class="timeline">
 
-                <div class="timeline-item reveal">
-                    <div class="timeline-marker"></div>
-                    <span class="timeline-date">MAY 2025 — JUNE 2025</span>
-                    <h3>Artificial Intelligence Intern</h3>
-                    <h4>Pimchip · Vellore</h4>
-                    <p>
-                        Gained foundational knowledge of Artificial
-                        Intelligence concepts and their practical applications.
-                    </p>
-                </div>
-
-                <div class="timeline-item reveal">
-                    <div class="timeline-marker"></div>
-                    <span class="timeline-date">MAY 2026</span>
+                <div class="timeline-item">
                     <h3>B.Sc. Data Science</h3>
                     <h4>SSS College of Arts, Science and Management</h4>
+                    <p>Thiruvalluvar University</p>
+                    <p>CGPA: 8.1</p>
+                    <span>Graduated May 2026</span>
+                </div>
+
+                <div class="timeline-item">
+                    <h3>AI Intern</h3>
+                    <h4>Pimchip, Vellore</h4>
                     <p>
-                        Thiruvalluvar University · CGPA: 8.1
+                        Gained exposure to Artificial Intelligence concepts
+                        and foundational AI technologies.
                     </p>
+                    <span>May 2025 – June 2025</span>
                 </div>
 
             </div>
-
         </section>
 
         <!-- CONTACT -->
-        <section class="contact-section" id="contact">
-
-            <div class="contact-inner reveal">
-                <span class="section-number">05 / GET IN TOUCH</span>
-
-                <h2>
-                    Let's build something
-                    <span>meaningful.</span>
-                </h2>
-
-                <p>
-                    Interested in connecting, collaborating or discussing
-                    opportunities in Data Science and AI/ML?
-                    I'd love to hear from you.
-                </p>
-
-                <a href="mailto:hemavathisundaresan88@gmail.com"
-                   class="contact-email">
-                    Let's talk ↗
-                </a>
-
-                <div class="contact-socials">
-                    <a href="https://www.linkedin.com/in/hemasundar88/"
-                       target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
-
-                    <a href="https://github.com/hemavathisundaresan"
-                       target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-
-                    <a href="Hemavathi.pdf" target="_blank">Resume ↗</a>
-                </div>
+        <section class="section contact" id="contact">
+            <div class="section-heading">
+                <p class="eyebrow">LET'S CONNECT</p>
+                <h2>Have a project in mind?<br>Let's talk<span>.</span></h2>
             </div>
 
+            <p>
+                I'm open to opportunities in Data Science,
+                AI/ML and Generative AI.
+            </p>
+
+            <a href="mailto:hemavathisundaresan88@gmail.com" class="btn-primary">
+                Contact Me ↗
+            </a>
+
+            <div class="social-links">
+                <a href="https://github.com/hemavathisundaresan" target="_blank">GitHub ↗</a>
+                <a href="https://www.linkedin.com/in/hemasundar88/" target="_blank">LinkedIn ↗</a>
+            </div>
         </section>
 
     </main>
 
-    <footer>
-        <a href="#home" class="footer-logo">H.</a>
-        <p>© 2026 Hemavathi Sundaresan · Made with curiosity ✦</p>
-        <a href="#home">Back to top ↑</a>
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>© 2026 Hemavathi Sundaresan. Designed & Built with care.</p>
     </footer>
 
     <script src="script.js"></script>
