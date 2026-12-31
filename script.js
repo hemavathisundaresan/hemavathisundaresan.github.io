@@ -1,156 +1,147 @@
 
 document.addEventListener("DOMContentLoaded", () => {
 
-    // FOOTER YEAR
+    // COPYRIGHT YEAR
     const year = document.getElementById("year");
+
     if (year) {
         year.textContent = new Date().getFullYear();
     }
 
+
     // MOBILE NAVIGATION
     const menuToggle = document.getElementById("menuToggle");
-    const navMenu = document.getElementById("navMenu");
+    const navLinks = document.getElementById("navLinks");
 
-    if (menuToggle && navMenu) {
-        menuToggle.addEventListener("click", () => {
-            const isOpen = navMenu.classList.toggle("open");
-            menuToggle.classList.toggle("active", isOpen);
-            menuToggle.setAttribute("aria-expanded", String(isOpen));
-            document.body.classList.toggle("menu-open", isOpen);
-        });
+    menuToggle.addEventListener("click", () => {
 
-        navMenu.querySelectorAll("a").forEach(link => {
-            link.addEventListener("click", () => {
-                navMenu.classList.remove("open");
-                menuToggle.classList.remove("active");
-                menuToggle.setAttribute("aria-expanded", "false");
-                document.body.classList.remove("menu-open");
-            });
-        });
-    }
+        navLinks.classList.toggle("open");
 
-    // SCROLL PROGRESS + HEADER
-    const progress = document.getElementById("scrollProgress");
-    const header = document.querySelector(".site-header");
+        const icon = menuToggle.querySelector("i");
 
-    function updateScroll() {
-        const scrollTop = window.scrollY;
-        const scrollHeight =
-            document.documentElement.scrollHeight - window.innerHeight;
-
-        const percentage = scrollHeight > 0
-            ? (scrollTop / scrollHeight) * 100
-            : 0;
-
-        if (progress) {
-            progress.style.width = percentage + "%";
+        if (navLinks.classList.contains("open")) {
+            icon.classList.replace("fa-bars", "fa-xmark");
+        } else {
+            icon.classList.replace("fa-xmark", "fa-bars");
         }
 
-        if (header) {
-            header.classList.toggle("scrolled", scrollTop > 40);
-        }
-    }
+    });
 
-    window.addEventListener("scroll", updateScroll, { passive: true });
-    updateScroll();
 
-    // SCROLL REVEAL
+    // CLOSE MOBILE MENU AFTER CLICKING A LINK
+    document.querySelectorAll(".nav-links a").forEach(link => {
+
+        link.addEventListener("click", () => {
+
+            navLinks.classList.remove("open");
+
+            const icon = menuToggle.querySelector("i");
+
+            icon.classList.remove("fa-xmark");
+            icon.classList.add("fa-bars");
+
+        });
+
+    });
+
+
+    // SCROLL REVEAL ANIMATION
     const revealElements = document.querySelectorAll(".reveal");
 
     if ("IntersectionObserver" in window) {
-        const revealObserver = new IntersectionObserver((entries, observer) => {
+
+        const observer = new IntersectionObserver((entries, obs) => {
+
             entries.forEach(entry => {
+
                 if (entry.isIntersecting) {
-                    entry.target.classList.add("visible");
-                    observer.unobserve(entry.target);
+
+                    entry.target.classList.add("active");
+
+                    obs.unobserve(entry.target);
+
                 }
+
             });
+
         }, {
             threshold: 0.12,
             rootMargin: "0px 0px -35px 0px"
         });
 
         revealElements.forEach(element => {
-            revealObserver.observe(element);
+            observer.observe(element);
         });
+
     } else {
+
         revealElements.forEach(element => {
-            element.classList.add("visible");
+            element.classList.add("active");
         });
+
     }
 
-    // CURSOR GLOW
-    const cursorGlow = document.getElementById("cursorGlow");
 
-    if (cursorGlow && window.matchMedia("(pointer: fine)").matches) {
-        document.addEventListener("mousemove", event => {
-            cursorGlow.style.left = event.clientX + "px";
-            cursorGlow.style.top = event.clientY + "px";
-            cursorGlow.style.opacity = "1";
+    // BACK TO TOP BUTTON
+    const backToTop = document.getElementById("backToTop");
+
+    window.addEventListener("scroll", () => {
+
+        if (window.scrollY > 500) {
+            backToTop.classList.add("show");
+        } else {
+            backToTop.classList.remove("show");
+        }
+
+    }, { passive: true });
+
+    backToTop.addEventListener("click", () => {
+
+        window.scrollTo({
+            top: 0,
+            behavior: "smooth"
         });
 
-        document.addEventListener("mouseleave", () => {
-            cursorGlow.style.opacity = "0";
-        });
-    }
-
-    // SUBTLE HERO PHOTO PARALLAX
-    const heroVisual = document.querySelector(".hero-visual");
-    const photoWrap = document.querySelector(".photo-wrap");
-
-    if (
-        heroVisual &&
-        photoWrap &&
-        window.matchMedia("(pointer: fine)").matches
-    ) {
-        heroVisual.addEventListener("mousemove", event => {
-            const rect = heroVisual.getBoundingClientRect();
-
-            const x = (event.clientX - rect.left) / rect.width - 0.5;
-            const y = (event.clientY - rect.top) / rect.height - 0.5;
-
-            photoWrap.style.transform =
-                `rotate(${x * 5}deg) translate(${x * 9}px, ${y * 9}px)`;
-        });
-
-        heroVisual.addEventListener("mouseleave", () => {
-            photoWrap.style.transform = "";
-        });
-    }
-
-    // SKILL CARD TILT
-    const skillTiles = document.querySelectorAll(".skill-tile");
-
-    if (window.matchMedia("(pointer: fine)").matches) {
-        skillTiles.forEach(tile => {
-            tile.addEventListener("mousemove", event => {
-                const rect = tile.getBoundingClientRect();
-
-                const x = (event.clientX - rect.left) / rect.width;
-                const y = (event.clientY - rect.top) / rect.height;
-
-                const rotateY = (x - 0.5) * 8;
-                const rotateX = (0.5 - y) * 8;
-
-                tile.style.transform =
-                    `perspective(600px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) translateY(-5px)`;
-            });
-
-            tile.addEventListener("mouseleave", () => {
-                tile.style.transform = "";
-            });
-        });
-    }
-
-    // PROJECT CARD MOUSE EFFECT
-    document.querySelectorAll(".work-card").forEach(card => {
-        card.addEventListener("mouseenter", () => {
-            card.classList.add("project-active");
-        });
-
-        card.addEventListener("mouseleave", () => {
-            card.classList.remove("project-active");
-        });
     });
+
+
+    // NAVIGATION ACTIVE SECTION
+    const sections = document.querySelectorAll("main section[id]");
+    const navigationLinks = document.querySelectorAll(".nav-links a");
+
+    if ("IntersectionObserver" in window) {
+
+        const sectionObserver = new IntersectionObserver(entries => {
+
+            entries.forEach(entry => {
+
+                if (entry.isIntersecting) {
+
+                    navigationLinks.forEach(link => {
+
+                        link.classList.remove("active-link");
+
+                        if (
+                            link.getAttribute("href") ===
+                            "#" + entry.target.id
+                        ) {
+                            link.classList.add("active-link");
+                        }
+
+                    });
+
+                }
+
+            });
+
+        }, {
+            threshold: 0.3
+        });
+
+        sections.forEach(section => {
+            sectionObserver.observe(section);
+        });
+
+    }
 
 });
