@@ -1,72 +1,55 @@
 
 document.addEventListener("DOMContentLoaded", () => {
 
-    // COPYRIGHT YEAR
-    const year = document.getElementById("year");
+    // Loading screen
+    const loader = document.getElementById("loader");
 
-    if (year) {
-        year.textContent = new Date().getFullYear();
-    }
+    window.addEventListener("load", () => {
+        loader.classList.add("hidden");
+    });
 
+    // Fallback in case page load event already happened
+    setTimeout(() => {
+        loader.classList.add("hidden");
+    }, 1800);
 
-    // MOBILE NAVIGATION
+    // Mobile navigation
     const menuToggle = document.getElementById("menuToggle");
     const navLinks = document.getElementById("navLinks");
 
     menuToggle.addEventListener("click", () => {
+        navLinks.classList.toggle("active");
 
-        navLinks.classList.toggle("open");
-
-        const icon = menuToggle.querySelector("i");
-
-        if (navLinks.classList.contains("open")) {
-            icon.classList.replace("fa-bars", "fa-xmark");
-        } else {
-            icon.classList.replace("fa-xmark", "fa-bars");
-        }
-
+        menuToggle.textContent =
+            navLinks.classList.contains("active") ? "✕" : "☰";
     });
 
-
-    // CLOSE MOBILE MENU AFTER CLICKING A LINK
+    // Close mobile menu after clicking a link
     document.querySelectorAll(".nav-links a").forEach(link => {
-
         link.addEventListener("click", () => {
-
-            navLinks.classList.remove("open");
-
-            const icon = menuToggle.querySelector("i");
-
-            icon.classList.remove("fa-xmark");
-            icon.classList.add("fa-bars");
-
+            navLinks.classList.remove("active");
+            menuToggle.textContent = "☰";
         });
-
     });
 
-
-    // SCROLL REVEAL ANIMATION
+    // Scroll reveal animations
     const revealElements = document.querySelectorAll(".reveal");
 
     if ("IntersectionObserver" in window) {
 
-        const observer = new IntersectionObserver((entries, obs) => {
+        const observer = new IntersectionObserver((entries, observer) => {
 
             entries.forEach(entry => {
 
                 if (entry.isIntersecting) {
-
-                    entry.target.classList.add("active");
-
-                    obs.unobserve(entry.target);
-
+                    entry.target.classList.add("visible");
+                    observer.unobserve(entry.target);
                 }
 
             });
 
         }, {
-            threshold: 0.12,
-            rootMargin: "0px 0px -35px 0px"
+            threshold: 0.12
         });
 
         revealElements.forEach(element => {
@@ -74,40 +57,13 @@ document.addEventListener("DOMContentLoaded", () => {
         });
 
     } else {
-
         revealElements.forEach(element => {
-            element.classList.add("active");
+            element.classList.add("visible");
         });
-
     }
 
-
-    // BACK TO TOP BUTTON
-    const backToTop = document.getElementById("backToTop");
-
-    window.addEventListener("scroll", () => {
-
-        if (window.scrollY > 500) {
-            backToTop.classList.add("show");
-        } else {
-            backToTop.classList.remove("show");
-        }
-
-    }, { passive: true });
-
-    backToTop.addEventListener("click", () => {
-
-        window.scrollTo({
-            top: 0,
-            behavior: "smooth"
-        });
-
-    });
-
-
-    // NAVIGATION ACTIVE SECTION
+    // Highlight active navigation link
     const sections = document.querySelectorAll("main section[id]");
-    const navigationLinks = document.querySelectorAll(".nav-links a");
 
     if ("IntersectionObserver" in window) {
 
@@ -117,25 +73,24 @@ document.addEventListener("DOMContentLoaded", () => {
 
                 if (entry.isIntersecting) {
 
-                    navigationLinks.forEach(link => {
-
+                    document.querySelectorAll(".nav-links a").forEach(link => {
                         link.classList.remove("active-link");
-
-                        if (
-                            link.getAttribute("href") ===
-                            "#" + entry.target.id
-                        ) {
-                            link.classList.add("active-link");
-                        }
-
                     });
+
+                    const activeLink = document.querySelector(
+                        `.nav-links a[href="#${entry.target.id}"]`
+                    );
+
+                    if (activeLink) {
+                        activeLink.classList.add("active-link");
+                    }
 
                 }
 
             });
 
         }, {
-            threshold: 0.3
+            rootMargin: "-30% 0px -60% 0px"
         });
 
         sections.forEach(section => {
