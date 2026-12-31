@@ -1,269 +1,72 @@
 
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Hemavathi Sundaresan - Data Science Graduate, Python, SQL, Machine Learning and Generative AI Enthusiast.">
-    <title>Hemavathi Sundaresan | Portfolio</title>
-    <link rel="stylesheet" href="style.css">
-</head>
+<!-- Projects Section -->
+<section id="projects" class="section">
+    <h2>My Projects</h2>
 
-<body>
+    <div class="projects-container">
 
-    <!-- Navigation -->
-    <header>
-        <nav class="navbar">
-            <h2>Hemavathi.</h2>
-
-            <ul>
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#education">Education</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
-
-    <!-- Home -->
-    <section id="home" class="hero">
-        <div class="hero-content">
-            <h1>Hi, I'm <span>Hemavathi Sundaresan</span></h1>
-
-            <h2>Data Science Graduate | Aspiring Data Scientist</h2>
-
+        <!-- Driver Drowsiness Detection -->
+        <div class="project-card">
+            <h3>Driver Drowsiness Detection System</h3>
             <p>
-                Python | SQL | Machine Learning | Generative AI
+                Python | TensorFlow | CNN | OpenCV | Streamlit
             </p>
-
-            <a href="#projects" class="btn">Explore My Projects</a>
-
-            <a href="Hemavathi.pdf" class="btn" target="_blank">
-                Download Resume
-            </a>
-        </div>
-    </section>
-
-    <!-- About -->
-    <section id="about" class="section">
-        <h2>About Me</h2>
-
-        <p>
-            I am a Data Science graduate with hands-on experience in Python,
-            SQL, data analysis and machine learning, developed through
-            academic projects and an AI internship.
-
-            I have experience in data cleaning, exploratory data analysis,
-            data visualization and predictive model development, along with
-            a working understanding of Deep Learning and Generative AI
-            concepts such as LLMs and RAG.
-
-            I am passionate about learning new technologies and building
-            practical solutions using data and AI. I am looking for
-            opportunities in Data Science, Data Analytics and AI/ML.
-        </p>
-    </section>
-
-    <!-- Skills -->
-    <section id="skills" class="section">
-        <h2>Technical Skills</h2>
-
-        <div class="skills-container">
-
-            <div class="skill-card">
-                <h3>Programming</h3>
-                <p>Python, SQL</p>
-            </div>
-
-            <div class="skill-card">
-                <h3>Python Libraries</h3>
-                <p>Pandas, NumPy, Matplotlib, Scikit-learn, Plotly, Statsmodels</p>
-            </div>
-
-            <div class="skill-card">
-                <h3>Data Analysis</h3>
-                <p>Data Cleaning, Data Preprocessing, EDA, Data Visualization</p>
-            </div>
-
-            <div class="skill-card">
-                <h3>Machine Learning</h3>
-                <p>Supervised Learning, Unsupervised Learning, Regression, Classification, Decision Trees</p>
-            </div>
-
-            <div class="skill-card">
-                <h3>Deep Learning</h3>
-                <p>ANN, CNN, Activation Functions, Forward and Backpropagation</p>
-            </div>
-
-            <div class="skill-card">
-                <h3>Generative AI</h3>
-                <p>LLM Fundamentals, Retrieval-Augmented Generation (RAG)</p>
-            </div>
-
-            <div class="skill-card">
-                <h3>Model Evaluation</h3>
-                <p>Model Training, Accuracy, Precision, Recall, F1-Score</p>
-            </div>
-
-            <div class="skill-card">
-                <h3>Tools</h3>
-                <p>Jupyter Notebook, VS Code, Git, GitHub, MS Excel (Basic)</p>
-            </div>
-
-        </div>
-    </section>
-
-    <!-- Projects -->
-    <section id="projects" class="section">
-        <h2>My Projects</h2>
-
-        <div class="projects-container">
-
-            <!-- Driver Drowsiness Detection -->
-            <div class="project-card">
-                <h3>Driver Drowsiness Detection System</h3>
-
-                <p class="project-tech">
-                    Python | TensorFlow | CNN | OpenCV | Streamlit
-                </p>
-
-                <p>
-                    Developed a real-time driver drowsiness detection
-                    system using a Convolutional Neural Network (CNN)
-                    to classify eye states as open or closed.
-                    Trained on 84,898 eye images from the MRL Eye Dataset,
-                    achieving 98.17% validation accuracy. Implemented
-                    webcam-based monitoring with an audio alert when
-                    eyes remain closed continuously for 2 seconds.
-                </p>
-
-                <a href="https://github.com/hemavathisundaresan/Driver-Drowsiness-Detection"
-                   target="_blank">
-                    View Project on GitHub
-                </a>
-            </div>
-
-            <!-- Crop Prediction -->
-            <div class="project-card">
-                <h3>Crop Prediction Using Machine Learning</h3>
-
-                <p class="project-tech">
-                    Python | Pandas | NumPy | Matplotlib | Scikit-learn
-                </p>
-
-                <p>
-                    Developed a machine learning model using a Decision
-                    Tree Classifier to predict suitable crops based on
-                    soil nutrients and environmental conditions.
-                    Performed data preprocessing and exploratory data
-                    analysis on 2,200 records. Achieved 97.95% test
-                    accuracy using an 80:20 train-test split and
-                    evaluated the model using precision, recall and F1-score.
-                </p>
-
-                <a href="https://github.com/hemavathisundaresan/Crop_Prediction_ML"
-                   target="_blank">
-                    View Project on GitHub
-                </a>
-            </div>
-
-            <!-- Stock Price Prediction -->
-            <div class="project-card">
-                <h3>Stock Price Prediction Using Machine Learning</h3>
-
-                <p class="project-tech">
-                    Python | yfinance | Pandas | Plotly | Statsmodels
-                </p>
-
-                <p>
-                    Developed a stock price prediction application using
-                    historical stock market data. Used the AutoReg
-                    autoregressive model to forecast future stock prices.
-                    Integrated yfinance for historical data retrieval
-                    and Plotly for interactive visualization of stock
-                    trends and forecasts. Implemented user login and
-                    registration functionality.
-                </p>
-
-                <a href="https://github.com/hemavathisundaresan/Stock-Price-Prediction-ML"
-                   target="_blank">
-                    View Project on GitHub
-                </a>
-            </div>
-
-        </div>
-    </section>
-
-    <!-- Education -->
-    <section id="education" class="section">
-        <h2>Education & Internship</h2>
-
-        <div class="education-card">
-            <h3>B.Sc. Data Science</h3>
-            <p>SSS College of Arts, Science and Management</p>
-            <p>Thiruvalluvar University</p>
-            <p>CGPA: 8.1</p>
-        </div>
-
-        <div class="education-card">
-            <h3>Higher Secondary Education</h3>
-            <p>PVM Government Higher Secondary School</p>
-            <p>Percentage: 70%</p>
-        </div>
-
-        <div class="education-card">
-            <h3>Artificial Intelligence Intern</h3>
-            <p>PIMCHIP | Vellore</p>
-            <p>May 2025 – June 2025</p>
             <p>
-                Gained foundational knowledge of Artificial Intelligence
-                concepts and their practical applications through
-                internship learning activities.
+                Developed a real-time driver drowsiness detection
+                system using a Convolutional Neural Network (CNN)
+                to classify eye states as open or closed.
+                Trained on 84,898 eye images from the MRL Eye Dataset,
+                achieving 98.17% validation accuracy. Implemented
+                webcam-based monitoring with an audio alert when
+                eyes remain closed continuously for 2 seconds.
             </p>
+            <a href="https://github.com/hemavathisundaresan/Driver-Drowsiness-Detection"
+               target="_blank" rel="noopener noreferrer">
+                View Project on GitHub
+            </a>
         </div>
-    </section>
 
-    <!-- Contact -->
-    <section id="contact" class="section">
-        <h2>Contact Me</h2>
-
-        <p>
-            Interested in connecting or discussing opportunities?
-            Feel free to reach out.
-        </p>
-
-        <p>
-            Email:
-            <a href="mailto:hemavathisundaresan88@gmail.com">
-                hemavathisundaresan88@gmail.com
+        <!-- Crop Prediction -->
+        <div class="project-card">
+            <h3>Crop Prediction Using Machine Learning</h3>
+            <p>
+                Python | Pandas | NumPy | Matplotlib | Scikit-learn
+            </p>
+            <p>
+                Developed a machine learning model using a Decision
+                Tree Classifier to predict suitable crops based on
+                soil nutrients and environmental conditions.
+                Performed data preprocessing and exploratory data
+                analysis on 2,200 records. Achieved 97.95% test
+                accuracy using an 80:20 train-test split and
+                evaluated the model using precision, recall and F1-score.
+            </p>
+            <a href="https://github.com/hemavathisundaresan/Crop_Prediction_ML"
+               target="_blank" rel="noopener noreferrer">
+                View Project on GitHub
             </a>
-        </p>
+        </div>
 
-        <p>
-            GitHub:
-            <a href="https://github.com/hemavathisundaresan"
-               target="_blank">
-                Visit GitHub
+        <!-- Stock Price Prediction -->
+        <div class="project-card">
+            <h3>Stock Price Prediction Using Machine Learning</h3>
+            <p>
+                Python | yfinance | Pandas | Plotly | Statsmodels
+            </p>
+            <p>
+                Developed a stock price prediction application using
+                historical stock market data. Used the AutoReg
+                autoregressive model to forecast future stock prices.
+                Integrated yfinance for historical data retrieval
+                and Plotly for interactive visualization of stock
+                trends and forecasts. Implemented user login and
+                registration functionality.
+            </p>
+            <a href="https://github.com/hemavathisundaresan/Stock-Price-Prediction-ML"
+               target="_blank" rel="noopener noreferrer">
+                View Project on GitHub
             </a>
-        </p>
+        </div>
 
-        <p>
-            LinkedIn:
-            <a href="https://www.linkedin.com/in/hemasundar88/"
-               target="_blank">
-                Visit LinkedIn
-            </a>
-        </p>
-    </section>
-
-    <!-- Footer -->
-    <footer>
-        <p>© 2026 Hemavathi Sundaresan. All Rights Reserved.</p>
-    </footer>
-
-    <script src="script.js"></script>
-
-</body>
-</html>
+    </div>
+</section>
